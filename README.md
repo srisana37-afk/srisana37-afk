@@ -45,3 +45,8 @@ a passionate Data Analyst
     <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows">
   </a>
 </p>
+
+
+### projects
+
+global-tech-layoff(https://github.com/srisana37-afk/global-tech-layoff)    

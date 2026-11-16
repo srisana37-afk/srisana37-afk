@@ -49,4 +49,5 @@ a passionate Data Analyst
 
 ### projects
 
-global-tech-layoff(https://github.com/srisana37-afk/global-tech-layoff)    
+global-tech-layoff(https://github.com/srisana37-afk/global-tech-layoff)  
+nepal-flood-analysis(https://github.com/srisana37-afk/Nepal-flood-analysis)
